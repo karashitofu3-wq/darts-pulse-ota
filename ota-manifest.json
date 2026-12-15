@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "appId": "com.dartspulse.app",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "minNativeVersion": "1.1.6",
-  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.4.zip",
-  "sha256": "54e7efff87d1a8ce0697a0ab23f85bb47e9db31bb4139921e4c2cd11df0b92c8",
-  "builtAt": "2026-12-15T11:59:19.549Z",
-  "notes": "Cross-day period graph overlap deduplication",
-  "signature": "4BRPAax3IJbgZ6csOlJ506opKpZ/Z7ONeZHPS/xBF5XALDd9bphFkAjN6rBGU+zc0r3l/ZM9CClvIWMJLnz58A=="
+  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.5.zip",
+  "sha256": "4a975c3a081f470bffab9f63ea96b6a9831f4ce74dfc95f3bbd931dd25b55805",
+  "builtAt": "2026-12-15T12:12:01.922Z",
+  "notes": "Sticky safe-area header and unified game-weighted averages",
+  "signature": "Yc3lyYZQ0xuROgto5Tuska1DXYlqRr4sCkmIdR2V1f2EmEWVKQwvmIQlmBkVl0BWPRgB87HssvQ+vOs0M4ye5Q=="
 }
