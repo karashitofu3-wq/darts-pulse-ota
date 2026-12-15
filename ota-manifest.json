@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "appId": "com.dartspulse.app",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "minNativeVersion": "1.1.6",
-  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.3.zip",
-  "sha256": "22bcb27dc06631dee52fd2a8a5c535475ec3a00d3c1c1da3a8872caa5f907a08",
-  "builtAt": "2026-12-15T11:47:13.957Z",
-  "notes": "HOME period graph chart plotting and edit toggle",
-  "signature": "sJvSobtHFf+uIg5jOzG7T69V6B8gBjzaMWaOszGqNZhtcJ0CknOtUCQqm00TXevIoCYxTFb11mTkPBeTkcj39Q=="
+  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.4.zip",
+  "sha256": "54e7efff87d1a8ce0697a0ab23f85bb47e9db31bb4139921e4c2cd11df0b92c8",
+  "builtAt": "2026-12-15T11:59:19.549Z",
+  "notes": "Cross-day period graph overlap deduplication",
+  "signature": "4BRPAax3IJbgZ6csOlJ506opKpZ/Z7ONeZHPS/xBF5XALDd9bphFkAjN6rBGU+zc0r3l/ZM9CClvIWMJLnz58A=="
 }
