@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "appId": "com.dartspulse.app",
-  "version": "1.1.4-ota.2",
-  "minNativeVersion": "1.1.4",
-  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.1.4-ota.2.zip",
-  "sha256": "157242ccf4ffa02c3f4edca3358e076d9dac8e0ad38df0634b5a6eb585171783",
-  "builtAt": "2026-12-15T10:09:11.437Z",
-  "notes": "Phase 4 live OTA verification bundle",
-  "signature": "1zB5UwPg9UIFbG+eg2gLsXbkChJmhramykchU24Q6qqa0iuZvIMtOsjiS0Qo+lQI7pf1c8uVd5TjEjyVXnFAQw=="
+  "version": "1.2.0",
+  "minNativeVersion": "1.1.6",
+  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.0.zip",
+  "sha256": "9a45688f515bceb0f75525e2c86e578a6b2ec01edb8bd93f1fcd08e2f00a72b6",
+  "builtAt": "2026-12-15T10:38:30.400Z",
+  "notes": "Phase 4 live OTA verification v1.2.0",
+  "signature": "4nqKZo9MzEB6YJE7fL0zNiGHx+nZSgsTx1AChwHpI5YPQGDc/liaEBer5JbEc4qkLrsegUIJvAQ83yy57/hFoQ=="
 }
