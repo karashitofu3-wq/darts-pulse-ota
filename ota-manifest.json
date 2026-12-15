@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "appId": "com.dartspulse.app",
-  "version": "1.2.0",
+  "version": "1.2.3",
   "minNativeVersion": "1.1.6",
-  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.0.zip",
-  "sha256": "9a45688f515bceb0f75525e2c86e578a6b2ec01edb8bd93f1fcd08e2f00a72b6",
-  "builtAt": "2026-12-15T10:38:30.400Z",
-  "notes": "Phase 4 live OTA verification v1.2.0",
-  "signature": "4nqKZo9MzEB6YJE7fL0zNiGHx+nZSgsTx1AChwHpI5YPQGDc/liaEBer5JbEc4qkLrsegUIJvAQ83yy57/hFoQ=="
+  "url": "https://karashitofu3-wq.github.io/darts-pulse-ota/bundles/darts-pulse-1.2.3.zip",
+  "sha256": "22bcb27dc06631dee52fd2a8a5c535475ec3a00d3c1c1da3a8872caa5f907a08",
+  "builtAt": "2026-12-15T11:47:13.957Z",
+  "notes": "HOME period graph chart plotting and edit toggle",
+  "signature": "sJvSobtHFf+uIg5jOzG7T69V6B8gBjzaMWaOszGqNZhtcJ0CknOtUCQqm00TXevIoCYxTFb11mTkPBeTkcj39Q=="
 }
